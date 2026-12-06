@@ -4,6 +4,11 @@
 
 <sub>IlluminaGIS v1.0.3 · Made with ❤️ in Italia</sub>
 
+<p align="center">
+  <img src="docs/illuminagis-banner.png" alt="IlluminaGIS" width="100%">
+</p>
+
+
 [![Release](https://img.shields.io/github/v/release/maxsassano/illuminagis?color=blue)](https://github.com/maxsassano/illuminagis/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20(64--bit)-informational)](https://github.com/maxsassano/illuminagis)
 [![.NET](https://img.shields.io/badge/.NET-10-purple)](https://dotnet.microsoft.com/)
